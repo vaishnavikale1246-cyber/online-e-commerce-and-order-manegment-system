@@ -14,7 +14,7 @@ customer support team
 ## uer story creation
 |ID|User story|
 
-|--|--|
+|-|-|
 
 |us-1|as a customer,i want to search and filter products,so that i can easily find the product.|
 
