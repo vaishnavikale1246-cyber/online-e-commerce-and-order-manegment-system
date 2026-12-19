@@ -11,7 +11,8 @@ backend devloper
 order manegment
 customer support team
 
-## suer story creation
+## uer story creation
+|--|--|
 |us-1|as a customer,i want to search and filter products,so that i can easily find the product.|
 |us-2|as a customer ,i want to add and remove item from my shopping cart,so that i can manage my order before checkout.|
 |us-3|as a customer,i want to make secure online payments,so that i can complete my purchase safely.|
