@@ -12,7 +12,10 @@ order manegment
 customer support team
 
 ## uer story creation
+|ID|User story|
+
 |--|--|
+
 |us-1|as a customer,i want to search and filter products,so that i can easily find the product.|
 
 |us-2|as a customer ,i want to add and remove item from my shopping cart,so that i can manage my order before checkout.|
