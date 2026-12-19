@@ -13,23 +13,14 @@ customer support team
 
 ## uer story creation
 |ID|User story|
-
 |-|-|
-
 |us-1|as a customer,i want to search and filter products,so that i can easily find the product.|
-
 |us-2|as a customer ,i want to add and remove item from my shopping cart,so that i can manage my order before checkout.|
-
 |us-3|as a customer,i want to make secure online payments,so that i can complete my purchase safely.|
-
 |us-4|as a customeri want to track my orders,so that i can knoe the current delivery status.|
-
 |us-5|as a store admin,i want to add ,edit,and delete product listing ,so that i can manage the product catalog.|
-
 |us-6|as a stare admin,i want to recive low -stock alerts,so that i can restock products on time.|
-
 |us-7|as a customer,i want to give product ratings and reviews,so that i can share my shopping experience with others.|
-
 |us-8|as a customer,i want to request returns and refunds within 7 days of delivery,so that i can get a refund for defective product.|
 
 ## Acceptance criteria(Given_When-Then)
